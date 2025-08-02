@@ -1,0 +1,31 @@
+<body class="expenses-body">
+    <div class="navbar">
+        <h2>🌾 Farmer Expense Tracker</h2>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="expenses.html" class="active">Expenses</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </div>
+
+    <div class="expenses-container">
+        <h2>Manage Your Expenses</h2>
+        <div class="expense-form">
+            <input type="text" id="expenseName" placeholder="Expense Name (e.g. Seeds)">
+            <input type="number" id="expenseAmount" placeholder="Amount (₹)">
+            <button id="addExpenseBtn">Add Expense</button>
+        </div>
+
+        <h3>Expense List</h3>
+        <ul id="expenseList"></ul>
+
+        <div class="summary">
+            <p><strong>Total Expenses:</strong> ₹ <span id="totalExpenses">0</span></p>
+            <p><strong>Remaining Savings:</strong> ₹ <span id="remainingSavings">0</span></p>
+        </div>
+    </div>
+<link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</body>

@@ -1,0 +1,24 @@
+<body class="profile-body">
+    <div class="navbar">
+        <h2>🌾 Farmer Expense Tracker</h2>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="expenses.html">Expenses</a>
+            <button id="logoutBtn">Logout</button>
+            <link rel="stylesheet" href="style.css">
+
+        </div>
+    </div>
+
+    <div class="profile-container">
+        <h2>Profile</h2>
+        <p>Username: <span id="profileUsername"></span></p>
+        <h3>Update Your Income</h3>
+        <input type="number" id="incomeInput" placeholder="Enter your income">
+        <button id="updateIncomeBtn">Update</button>
+        <p id="incomeMessage" class="success"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
